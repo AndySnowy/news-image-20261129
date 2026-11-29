@@ -1,5 +1,5 @@
 import os, shutil
-# Drop the finished front page into the output folder.
+# Polish: drop the finished 1024x1024 front page into the output folder.
 B='''import os, shutil
 here = os.path.dirname(os.path.abspath(__file__))
 src = os.path.join(here, "entry.png")
